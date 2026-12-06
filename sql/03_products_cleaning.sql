@@ -271,7 +271,7 @@ select*from tproducts_raw;
 -- inserting values in our table
 
 copy tproducts_raw(product_category_name,product_category_name_english)
-from 'D:\LAZARUS\Portfolio Projects\Project 2 (SQL Cleaning and Analysis + PowerBI)\Olist\product_category_name_translation.csv'
+from 'path/to/olist_products_dataset.csv'
 csv header;
 select*from tproducts_raw;
 
