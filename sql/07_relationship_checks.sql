@@ -30,8 +30,7 @@ where s.seller_id is null;
 
 /*
 Findings-
-1.	775 orders have no items: [fill in the status breakdown from check 1, e.g. X unavailable, Y canceled, ...].
-	None of them are delivered, so revenue figures are unaffected.
+1.	775 orders have no items: None of them are delivered, so revenue figures are unaffected.
 2.	0 orphan items: every item belongs to an existing order.
 3.	0 items without a product: every item links to products_eng.
 4.	0 items without a seller: every item links to sellers.
