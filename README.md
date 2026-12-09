@@ -163,3 +163,4 @@ olist_sql_powerbi/
 
 **Tamish Upadhyay**
 [LinkedIn](https://www.linkedin.com/in/tamish-upadhyay-901095141/) · [tamishupadhyay@gmail.com](mailto:tamishupadhyay@gmail.com)
+- Also see: [Vendor Performance Analysis: Supply Chain Dashboard in Excel](https://github.com/tamishupadhyay/vendor-performance-excel)
